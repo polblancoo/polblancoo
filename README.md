@@ -1,78 +1,119 @@
-<h2 align="left">Hi 👋! I'm Pablo Blanco</h2>
-<h3 align="left">A Blockchain Developer focused on Rust and Smart Contracts</h3>
-
-###
-
-<img align="right" height="150" src="https://avatars.githubusercontent.com/u/73712544?v=4"  />
-
-###
-
-<div align="left">
-  <!-- Rust badge -->
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" height="30" alt="rust logo" />
-  <img width="12" />
-  <!-- TypeScript badge -->
- <!-- 
-   
-  -->
-  <!-- Solana badge -->
-  <img src="https://img.shields.io/badge/Solana-000000?style=for-the-badge&logo=solana&logoColor=white" height="30" alt="solana logo" />
-  <img width="12" />
-  <!-- Sui badge -->
-  <img src="https://img.shields.io/badge/Sui-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDIyQzE3LjUyMjggMjIgMjIgMTcuNTIyOCAyMiAxMkMyMiA2LjQ3NzE1IDE3LjUyMjggMiAxMiAyQzYuNDc3MTUgMiAyIDYuNDc3MTUgMiAxMkMyIDE3LjUyMjggNi40NzcxNSAyMiAxMiAyMloiIGZpbGw9IiMwMDAwMDAiLz4KPHBhdGggZD0iTTcuMzg2NzIgMTEuODc5N0M3LjM4NjcyIDkuMDA4MzggOS42MTk0OCA2Ljc3NTYyIDE2LjQ5MDggNi43NzU2MkMxNS4zNjIxIDYuNzc1NjIgMTcuNTk0OSA5LjAwODM4IDE3LjU5NDkgMTEuODc5N0MxNy41OTQ5IDE0Ljc1MSAxNS4zNjIxIDE2Ljk4MzggMTIuNDkwOCAxNi45ODM4QzkuNjE5NDggMTYuOTgzOCA3LjM4NjcyIDE0Ljc1MSA3LjM4NjcyIDExLjg3OTdaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K&logoColor=white" height="30" alt="sui logo" />
-  <img width="12" />
-  <!-- Polkadot badge -->
-  <img src="https://img.shields.io/badge/Polkadot-E6007A?style=for-the-badge&logo=polkadot&logoColor=white" height="30" alt="polkadot logo" />
-  <img width="12" />
- 
-### 📊 Development Current
--BitacoraAi : A dashboard platform for task distribution across teams and projects, featuring AI as an integral part of the team. Includes expense tracking (via tokens) per project/team, as well as a calendar, Gantt charts, and a whiteboard. The platform can be hosted on a server—utilizing either local or paid AI models—allowing team members to connect and collaborate on their respective projects while working alongside the AI.
-
--Bittensor TAO Collector System
- API Consumer for data ingestion
- Web App for service delivery and data visualization
- Integrated AI for app interaction (web API) with Bittensor
-
--Tubetui Term youtube (tabs downloads, video, music in term) Lic. Mit.
-
--DonPoker App (Comprehensive online Poker School, management of own players, open school)
-🦀 (https://donpoker.io)
-***********
-Development of a comprehensive collector system for the Bittensor TAO network, featuring an API consumer layer, a web application for data visualization and service delivery, and integrated artificial intelligence for seamless interaction with the Bittensor web API.
-
-### 🔨 Currently Working On
-- 🦀 "Building a DeFi protocol analytic on Tao Eccosistem and Hype  with ..."
-- Rust 
-- Dioxus
-- btcli
-- more...
-
-### 📊 Development Activity
-
-![GitHub User's stars](https://img.shields.io/github/stars/polblancoo?style=social)
-![GitHub followers](https://img.shields.io/github/followers/polblancoo?style=social)
-
-### 📊 GitHub Analytics
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:7aa2f7&height=200&section=header&text=Pablo%20Blanco&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Rust%20Developer%20%E2%80%A2%20Terminal%20Apps%20%E2%80%A2%20Blockchain&descAlignY=58&descSize=18" alt="Pablo Blanco - Rust Developer" />
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=polblancoo&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=polblancoo&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+fast+tools+in+Rust+%F0%9F%A6%80;Terminal+apps+with+ratatui;Self-hosted+platforms+for+AI+agents;Solana+%E2%80%A2+Sui+%E2%80%A2+Polkadot+%E2%80%A2+Bittensor" alt="What I do" />
+
+[![X](https://img.shields.io/badge/@polblancoo-1a1b26?style=for-the-badge&logo=x&logoColor=7aa2f7)](https://x.com/polblancoo)
+[![DonPoker](https://img.shields.io/badge/donpoker.io-1a1b26?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7)](https://donpoker.io)
+
+![Followers](https://img.shields.io/github/followers/polblancoo?style=flat&color=7aa2f7&label=Followers)
+![Stars](https://img.shields.io/github/stars/polblancoo?style=flat&color=7aa2f7&label=Stars&affiliations=OWNER)
+
 </div>
+
+---
+
+## 👋 About me
+
+I'm a software developer focused on **Rust**. I build terminal applications, self-hosted platforms and blockchain tooling, with an eye on performance and keeping control of your own data.
+
+- 🔭 Working on **BitacoraAI** and a data platform for the **Bittensor (TAO)** network
+- ⛓️ Experience with **Solana**, **Sui** (Move), **Polkadot** (Substrate, ink!) and **Bittensor**
+- 🐧 Linux user who likes keyboard-first workflows
+
+---
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [📺 tubetui](https://github.com/polblancoo/tubetui)
+YouTube, local videos and music in your terminal. Tabs, embedded video, subscriptions, downloads and SponsorBlock.
+
+`Rust` `ratatui` `mpv`
+
+[![Stars](https://img.shields.io/github/stars/polblancoo/tubetui?style=flat&color=7aa2f7)](https://github.com/polblancoo/tubetui/stargazers) [**Website →**](https://polblancoo.github.io/tubetui/)
+
+</td>
+<td width="50%" valign="top">
+
+### [🎛️ BitacoraAI](https://github.com/polblancoo/bitacoraai)
+Self-hosted board where your coding AIs work as part of the team, with per-command permissions, sandboxing, budgets and audit trail.
+
+`Rust` `axum` `SQLite` `Tauri`
+
+[![Stars](https://img.shields.io/github/stars/polblancoo/bitacoraai?style=flat&color=7aa2f7)](https://github.com/polblancoo/bitacoraai/stargazers) [**Website →**](https://polblancoo.github.io/bitacoraai/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🖥️ fluxbox-optimal](https://github.com/polblancoo/fluxbox-optimal)
+A fast, keyboard-first Fluxbox desktop in Tokyo Night, ready to install.
+
+`Shell` `Fluxbox` `kitty` `rofi`
+
+[![Stars](https://img.shields.io/github/stars/polblancoo/fluxbox-optimal?style=flat&color=7aa2f7)](https://github.com/polblancoo/fluxbox-optimal/stargazers)
+
+</td>
+<td width="50%" valign="top">
+
+### [🦑 Curso-Ink](https://github.com/polblancoo/Curso-Ink)
+Introductory course to ink! smart contracts for Polkadot, with examples (in Spanish).
+
+`Rust` `ink!` `Substrate`
+
+[![Stars](https://img.shields.io/github/stars/polblancoo/Curso-Ink?style=flat&color=7aa2f7)](https://github.com/polblancoo/Curso-Ink/stargazers)
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=polblancoo&theme=radical&hide_border=true" alt="GitHub Streak" />
+<a href="https://github.com/polblancoo/tubetui"><img width="80%" src="https://raw.githubusercontent.com/polblancoo/tubetui/main/docs/preview.png" alt="tubetui screenshot" /></a>
 </div>
 
-### 💼 Professional Overview
+---
 
-<p align="left">I'm a software engineer specializing in <b>Rust</b> and blockchain technologies. My work focuses on building high-performance applications and secure smart contracts for leading blockchain ecosystems.</p>
+## 🔨 Also building
 
-<p align="left"><b>Core Expertise:</b></p>
-<ul align="left">
-  <li>Rust applications with direct connections to <b>Solana, Sui, Polkadot</b> blockchains</li>
-  <li>Smart contract development for <b>Polkadot</b> (Substrate pallets),<b>Tao</b> (Rust-App Blockchain), <b>Sui</b> (Move), and <b>Solana</b> (Native programs)</li>
-</ul>
+| Project | Description |
+|---|---|
+| **TAO Collector** | Data ingestion from the Bittensor network, a web app for visualization, and integrated AI to interact with it |
+| [**DonPoker**](https://donpoker.io) | Online poker school with player management and open classes |
 
-<p align="left"><b>Currently:</b> Deepening my contributions to open-source blockchain infrastructure and exploring innovative use cases for decentralized systems.</p>
+---
 
-<p align="left">📫 <b>How to reach me:</b> [polblancoo@gmail.com]</p>
+## 🧰 Tech stack
+
+![Rust](https://img.shields.io/badge/Rust-1a1b26?style=flat-square&logo=rust&logoColor=white)
+![Ratatui](https://img.shields.io/badge/Ratatui-1a1b26?style=flat-square&logo=ratatui&logoColor=white)
+![Dioxus](https://img.shields.io/badge/Dioxus-1a1b26?style=flat-square)
+![Axum](https://img.shields.io/badge/Axum-1a1b26?style=flat-square)
+![Tauri](https://img.shields.io/badge/Tauri-1a1b26?style=flat-square&logo=tauri&logoColor=24C8DB)
+![SQLite](https://img.shields.io/badge/SQLite-1a1b26?style=flat-square&logo=sqlite&logoColor=7aa2f7)
+![Solana](https://img.shields.io/badge/Solana-1a1b26?style=flat-square&logo=solana&logoColor=9945FF)
+![Sui](https://img.shields.io/badge/Sui-1a1b26?style=flat-square&logo=sui&logoColor=4DA2FF)
+![Polkadot](https://img.shields.io/badge/Polkadot-1a1b26?style=flat-square&logo=polkadot&logoColor=E6007A)
+![Bittensor](https://img.shields.io/badge/Bittensor-1a1b26?style=flat-square&logo=bittensor&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1a1b26?style=flat-square&logo=linux&logoColor=FCC624)
+![Shell](https://img.shields.io/badge/Shell-1a1b26?style=flat-square&logo=gnubash&logoColor=4EAA25)
+
+---
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=polblancoo&theme=tokyonight" alt="Profile details" />
+
+<img height="165" src="https://streak-stats.demolab.com?user=polblancoo&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=polblancoo&theme=tokyonight" alt="Repositories per language" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b26&height=100&section=footer" alt="" />
