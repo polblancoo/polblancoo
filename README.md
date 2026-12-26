@@ -18,7 +18,7 @@
 
 I'm a software developer focused on **Rust**. I build terminal applications, self-hosted platforms and blockchain tooling, with an eye on performance and keeping control of your own data.
 
-- 🃏 **Technology and Development Lead** at [**Don Poker**](https://donpoker.io), an online poker school. I lead the platform's tech and development
+- 🃏 **Technology and Development Lead** at [**Don Poker**](https://donpoker.io), an online poker school. I lead the platform's tech and development. Stack: `HTML` `CSS` `JavaScript` on Hostinger, trilingual site (ES/EN/PT)
 - 🔭 Working on **BitacoraAI** and a data platform for the **Bittensor (TAO)** network
 - ⛓️ Experience with **Solana**, **Sui** (Move), **Polkadot** (Substrate, ink!) and **Bittensor**
 - 🐧 Linux user who likes keyboard-first workflows
