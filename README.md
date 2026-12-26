@@ -18,7 +18,7 @@
 
 I'm a software developer focused on **Rust**. I build terminal applications, self-hosted platforms and blockchain tooling, with an eye on performance and keeping control of your own data.
 
-- 🃏 **Technology and Development Lead** at [**Don Poker**](https://donpoker.io), an online poker school. I lead the platform's tech and development. Stack: `HTML` `CSS` `JavaScript` on Hostinger, trilingual site (ES/EN/PT)
+- 🃏 **Technology and Development Lead** at [**Don Poker**](https://donpoker.io), an online poker school. I lead the platform's tech and development. Everything integrated in one stack: `Rust` `axum` `SQLite` `WASM` `Tauri` `rayon`, with a web GUI in `HTML/JS` and our own GTO solver
 - 🔭 Working on **BitacoraAI** and a data platform for the **Bittensor (TAO)** network
 - 🧱 **BitacoraAI** stack: `Rust` `axum` `SQLite` `Tauri`
 - 📡 **TAO Collector** and others: `Rust` `Dioxus` `axum` `SQLite` · `ratatui` for terminal apps
